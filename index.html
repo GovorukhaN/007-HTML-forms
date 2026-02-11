@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Загрузка файла</title>
+</head>
+<body>
+    <h1>Загрузка файла на сервер</h1>
+    
+    <form action="upload.php" method="post" enctype="multipart/form-data">
+        <div>
+            <label for="file_name">С каким именем сохранить файл на сервере:</label>
+            <input type="text" name="file_name" id="file_name" required>
+        </div>
+        <br>
+        <div>
+            <label for="content">Выберите файл:</label>
+            <input type="file" name="content" id="content" required>
+        </div>
+        <br>
+        <button type="submit">Загрузить</button>
+    </form>
+</body>
+</html>
